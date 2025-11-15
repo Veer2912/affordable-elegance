@@ -1,4 +1,5 @@
 import { Mail, Calendar, User } from "lucide-react";
+import vguLogo from "@/assets/vgu-logo.png";
 
 const ContactSection = () => {
   return (
@@ -17,12 +18,12 @@ const ContactSection = () => {
             
             <div className="flex items-center justify-center gap-4 text-lg text-text-body">
               <User className="w-6 h-6 text-primary" />
-              <span>Presented by [Your Name/Department]</span>
+              <span>Presented by: Shruti Jha, Prachi Chauhan, Vishnu Meena</span>
             </div>
             
             <div className="flex items-center justify-center gap-4 text-lg text-text-body">
-              <Mail className="w-6 h-6 text-primary" />
-              <span>Contact: [email@college.edu]</span>
+              <User className="w-6 h-6 text-primary" />
+              <span>Supervisor: Dr. Sandeep Kumar Jain, Assistant Professor</span>
             </div>
           </div>
         </div>
@@ -38,6 +39,11 @@ const ContactSection = () => {
           </div>
           
           <div className="mt-12 pt-8 border-t border-border">
+            <img 
+              src={vguLogo} 
+              alt="Vivekananda Global University, Jaipur - NAAC A+ Grade Accredited" 
+              className="h-20 mx-auto mb-6"
+            />
             <p className="text-sm text-muted-foreground">
               © {new Date().getFullYear()} Affordable Elegance: Small Space Styling
             </p>
