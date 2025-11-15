@@ -5,10 +5,6 @@ const ContactSection = () => {
   return (
     <section id="contact" className="py-24 px-4 bg-background">
       <div className="max-w-4xl mx-auto text-center">
-        <h2 className="text-5xl md:text-6xl font-bold text-text-display mb-6">
-          Seminar Details
-        </h2>
-        
         <div className="bg-card rounded-2xl p-12 shadow-lg mb-12">
           <div className="space-y-8">
             <div className="flex items-center justify-center gap-4 text-lg text-text-body">
